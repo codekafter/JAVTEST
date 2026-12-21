@@ -1,6 +1,6 @@
 # Island Hopper 🚤🌊🏝️
 
-Κοινό αποθετήριο για το **Maven multi-module** project:
+'Εχουμε:
 - `client/` — Μέρος Α: Island Hopper Client (lib)
 - `app/` — Μέρος Β: Island Hopper App (GUI)
 
